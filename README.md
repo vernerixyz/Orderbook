@@ -1,7 +1,7 @@
 # Limit Order Book
 A C++ order book and matching engine supporting limit and market orders, cancellation, modification, and partial fills. Matching follows price-time priority the best price trades first with FIFO (First In, First Out).
 
-Requires a C++ 17-compatible compiler to build.
+Requires a C++ 17 compatible compiler to build.
 
 <details>
 <summary>Read</summary>
